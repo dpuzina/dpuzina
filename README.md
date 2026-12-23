@@ -1,4 +1,4 @@
-<a href="https://dpuzina.com"><img src="assets/banner.svg" alt="Daniels Puzina, Commerce Engineer. Commerce systems. Built to perform." width="100%"></a>
+<a href="https://dpuzina.com"><img src="assets/banner.jpg" alt="dpuzina: I help growing eCommerce businesses build reliable platforms, connect systems and automate daily operations. Development, integrations, DevOps, AI automation. Magento, Adobe Commerce, Akeneo, Hyvä, Algolia." width="100%"></a>
 
 <p align="center">
   <a href="https://dpuzina.com"><img alt="Website" src="https://img.shields.io/badge/dpuzina.com-0b1020?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
