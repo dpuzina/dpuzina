@@ -1,9 +1,9 @@
-<a href="https://dpuzina.com"><img src="assets/banner.jpg" alt="dpuzina: I help growing eCommerce businesses build reliable platforms, connect systems and automate daily operations. Development, integrations, DevOps, AI automation. Magento, Adobe Commerce, Akeneo, Hyvä, Algolia." width="100%"></a>
+<a href="https://dpuzina.com"><img src="assets/banner.jpg" alt="dpuzina. Commerce engineer, Riga / remote. Commerce systems. Built to perform. 10+ years commerce engineering, Adobe Expert, production AI." width="100%"></a>
 
 <p align="center">
-  <a href="https://dpuzina.com"><img alt="Website" src="https://img.shields.io/badge/dpuzina.com-0b1020?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://linkedin.com/in/dpuzina"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:puzinadaniels@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ff6a3d?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://dpuzina.com"><img alt="Website" src="https://img.shields.io/badge/dpuzina.com-c7ff3d?style=for-the-badge&logo=googlechrome&logoColor=080a08"></a>
+  <a href="https://linkedin.com/in/dpuzina"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-080a08?style=for-the-badge&logo=linkedin&logoColor=c7ff3d"></a>
+  <a href="mailto:puzinadaniels@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-080a08?style=for-the-badge&logo=gmail&logoColor=c7ff3d"></a>
 </p>
 
 ### Hi, I'm Daniels
