@@ -4,12 +4,11 @@
   <a href="https://dpuzina.com"><img alt="Website" src="https://img.shields.io/badge/dpuzina.com-0b1020?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://linkedin.com/in/dpuzina"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:puzinadaniels@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ff6a3d?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://bitmerce.com"><img alt="Bitmerce" src="https://img.shields.io/badge/Bitmerce-111a33?style=for-the-badge&logo=shopify&logoColor=white"></a>
 </p>
 
 ### Hi, I'm Daniels
 
-I'm a commerce engineer from Riga, Latvia, with 10+ years building and rescuing online stores: architecture, development, performance and security for Magento, Adobe Commerce, Hyvä, Shopify and WooCommerce. As a team lead I've run 12-15 store projects at once, and I'm the founder of [**Bitmerce**](https://bitmerce.com), a senior commerce delivery partner for merchants and agencies.
+I'm a commerce engineer from Riga, Latvia, with 10+ years building and rescuing online stores: architecture, development, performance and security for Magento, Adobe Commerce, Hyvä, Shopify and WooCommerce. As a team lead I've run 12-15 store projects at once. Today I work independently through [**dpuzina.com**](https://dpuzina.com) as a senior commerce engineer for merchants and agencies.
 
 These days I spend a lot of time on **AI agents that do real engineering work**: code review, diagnostics, security checks and delivery pipelines with evidence, not demos.
 
