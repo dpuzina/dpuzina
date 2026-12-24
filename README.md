@@ -8,7 +8,7 @@
 
 ### Hi, I'm Daniels
 
-I'm a commerce engineer from Riga, Latvia, with 10+ years building and rescuing online stores: architecture, development, performance and security for Magento, Adobe Commerce, Hyvä, Shopify and WooCommerce. As a team lead I've run 12-15 store projects at once. Today I work independently through [**dpuzina.com**](https://dpuzina.com) as a senior commerce engineer for merchants and agencies.
+I'm a commerce engineer from Riga, Latvia, with 10+ years building and rescuing online stores: architecture, development, performance and security for Magento, Adobe Commerce, Hyvä, Shopify and WooCommerce. As a team lead I've run 12-15 store projects at once. I've also worked on security and maintenance of a complex fintech application. Today I work independently through [**dpuzina.com**](https://dpuzina.com) as a senior commerce engineer for merchants and agencies.
 
 These days I spend a lot of time on **AI agents that do real engineering work**: code review, diagnostics, security checks and delivery pipelines with evidence, not demos.
 
