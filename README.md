@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://dpuzina.com"><img alt="Website" src="https://img.shields.io/badge/dpuzina.com-c7ff3d?style=for-the-badge&logo=googlechrome&logoColor=080a08"></a>
   <a href="https://linkedin.com/in/dpuzina"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-080a08?style=for-the-badge&logo=linkedin&logoColor=c7ff3d"></a>
-  <a href="mailto:puzinadaniels@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-080a08?style=for-the-badge&logo=gmail&logoColor=c7ff3d"></a>
+  <a href="mailto:me@dpuzina.com"><img alt="Email" src="https://img.shields.io/badge/Email-080a08?style=for-the-badge&logo=gmail&logoColor=c7ff3d"></a>
 </p>
 
 ### Hi, I'm Daniels
@@ -54,4 +54,4 @@ These days I spend a lot of time on **AI agents that do real engineering work**:
 
 #### Let's talk
 
-Store that needs to be faster, safer or easier to change? Agency that needs senior Magento or Adobe Commerce capacity? Reach me at [dpuzina.com](https://dpuzina.com), on [LinkedIn](https://linkedin.com/in/dpuzina) or at [puzinadaniels@gmail.com](mailto:puzinadaniels@gmail.com). I speak English, Latvian and Russian.
+Store that needs to be faster, safer or easier to change? Agency that needs senior Magento or Adobe Commerce capacity? Reach me at [dpuzina.com](https://dpuzina.com), on [LinkedIn](https://linkedin.com/in/dpuzina) or at [me@dpuzina.com](mailto:me@dpuzina.com). I speak English, Latvian and Russian.
