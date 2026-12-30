@@ -1,4 +1,4 @@
-<a href="https://dpuzina.com"><img src="assets/banner.jpg" alt="dpuzina. Commerce engineer, Riga / remote. Commerce systems. Built to perform. 10+ years commerce engineering, Adobe Expert, production AI." width="100%"></a>
+<a href="https://dpuzina.com"><img src="assets/banner.jpg" alt="dpuzina.com. Senior ecommerce engineer, Riga, Latvia. Commerce systems. Built to perform. 10+ years, 4x Adobe Certified, led a 15-store portfolio. Stack: storefront, backend, integrations, security, cloud and AI." width="100%"></a>
 
 <p align="center">
   <a href="https://dpuzina.com"><img alt="Website" src="https://img.shields.io/badge/dpuzina.com-c7ff3d?style=for-the-badge&logo=googlechrome&logoColor=080a08"></a>
