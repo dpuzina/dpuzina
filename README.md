@@ -8,17 +8,18 @@
 
 ### Hi, I'm Daniels
 
-I'm a commerce engineer from Riga, Latvia, with 10+ years building and rescuing online stores: architecture, development, performance and security for Magento, Adobe Commerce, Hyvä, Shopify and WooCommerce. As a team lead I've run 12-15 store projects at once. I've also worked on security and maintenance of a complex fintech application. Today I work independently through [**dpuzina.com**](https://dpuzina.com) as a senior commerce engineer for merchants and agencies.
+I'm a senior ecommerce engineer from Riga, Latvia. For 10+ years I've built, secured and automated online stores on Adobe Commerce, Shopify, WooCommerce and headless setups. As a lead engineer I ran 12-15 store projects at once, and I've done security and maintenance work on a complex fintech application. I work independently through [**dpuzina.com**](https://dpuzina.com) for store teams and agencies, and I'm open to new projects.
 
-These days I spend a lot of time on **AI agents that do real engineering work**: code review, diagnostics, security checks and delivery pipelines with evidence, not demos.
+These days a lot of my time goes into **AI agents in production**: code review, diagnostics, security checks and delivery pipelines that leave evidence for every change, not demos.
 
 #### What I work on
 
-- **Commerce architecture**: checkout, catalog, ERP/PIM, logistics and infrastructure that hold up under load
-- **Performance**: Core Web Vitals, backend profiling, cache and search tuning tied to revenue
-- **Commerce security**: hardening, exposure reduction, DAST in CI, incident-ready setups
-- **AI automation and agents**: agent workflows, skills and tooling for e-commerce teams
-- **Platform engineering**: Magento 2 / Adobe Commerce modules, Hyvä themes, integrations (REST, GraphQL, SOAP)
+- **Store security and hardening**: security reviews, SAST and DAST in CI, patching, incident-ready setups
+- **ERP, PIM, payment integrations**: orders, stock, customer-specific pricing and payment flows over REST, GraphQL and SOAP
+- **Site speed and Core Web Vitals**: frontend work, backend profiling, cache and search tuning
+- **Automated QA and releases**: Playwright and Selenium tests, CI/CD and patch pipelines with checks at every step
+- **AI agents in production**: agent workflows for review, diagnostics and delivery that a team can audit
+- **Architecture and platform work**: Adobe Commerce and Hyvä, Shopify, WooCommerce and headless storefronts
 
 #### Stack
 
@@ -54,4 +55,4 @@ These days I spend a lot of time on **AI agents that do real engineering work**:
 
 #### Let's talk
 
-Store that needs to be faster, safer or easier to change? Agency that needs senior Magento or Adobe Commerce capacity? Reach me at [dpuzina.com](https://dpuzina.com), on [LinkedIn](https://linkedin.com/in/dpuzina) or at [me@dpuzina.com](mailto:me@dpuzina.com). I speak English, Latvian and Russian.
+Store that needs to be faster, safer or easier to change? Agency that needs a senior ecommerce lead? Reach me at [dpuzina.com](https://dpuzina.com), on [LinkedIn](https://linkedin.com/in/dpuzina) or at [me@dpuzina.com](mailto:me@dpuzina.com). I speak English, Latvian and Russian.
